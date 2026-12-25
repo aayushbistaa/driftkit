@@ -1,0 +1,4 @@
+interface:
+  display_name: "Driftkit"
+  short_description: "Design, review, and redesign websites with your agent"
+  default_prompt: "Use $driftkit to find relevant examples and design a website for my product."
